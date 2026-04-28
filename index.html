@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobbguru</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#hero" class="logo" aria-label="Jobbguru hjem">
+        <img src="logo_upscaled.png" alt="Jobbguru logo" />
+        <span>Jobbguru</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="#patricia">Patricia</a>
+        <a href="#about">Om oss</a>
+        <a href="#booking">Book time</a>
+        <a href="#contact">Kontakt</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <div class="hero-text">
+          <h1>Finn den riktige karrieren for deg</h1>
+          <p>
+            Vi hjelper deg med å finne retningen som passer for akkurat deg.
+            Book en gratis samtale i dag.
+          </p>
+          <a href="#booking" class="btn btn-primary">Book gratis samtale</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="patricia" class="patricia section">
+      <div class="container">
+        <div class="patricia-card">
+          <div class="patricia-copy">
+            <p class="eyebrow">Møt Patricia</p>
+            <h2>En trygg sparringspartner når du skal finne veien videre</h2>
+            <p>
+              Patricia brenner for å hjelpe mennesker med å se egne styrker,
+              sortere valgmuligheter og ta gode karrierevalg med mer ro og klarhet.
+            </p>
+            <p>
+              Hun har erfaring med veiledning, tett oppfølging og samtaler med mennesker i ulike faser av arbeidslivet.
+              Med en varm og praktisk tilnærming gjør hun det enklere å sette ord på hva du vil,
+              hva du er god på og hvilke steg som faktisk tar deg videre.
+            </p>
+          </div>
+
+          <div class="patricia-portrait-wrap">
+            <div class="patricia-portrait">
+              <img src="anonymous.png" alt="Midlertidig portrett av Patricia" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="booking section">
+      <div class="container">
+        <h2 class="section-title">Velg en dato og tid som passer for deg</h2>
+
+        <div class="booking-grid">
+          <div class="calendar-card card">
+            <div class="calendar-header">
+              <button id="prevMonth" class="calendar-nav-btn" type="button">&#10094;</button>
+              <h3 id="monthLabel">April 2026</h3>
+              <button id="nextMonth" class="calendar-nav-btn" type="button">&#10095;</button>
+            </div>
+
+            <div class="weekday-row">
+              <span>Ma</span>
+              <span>Ti</span>
+              <span>On</span>
+              <span>To</span>
+              <span>Fr</span>
+              <span>Lø</span>
+              <span>Sø</span>
+            </div>
+
+            <div id="calendarDays" class="calendar-days"></div>
+
+            <p class="helper-text">
+              Når du trykker på en dato, vil du få opp tidspunkter som er ledige under.
+            </p>
+          </div>
+
+          <div class="booking-form-side">
+            <div class="card form-card">
+              <h3>Dine opplysninger</h3>
+
+              <form id="bookingForm">
+                <label for="name">Navn</label>
+                <input id="name" name="name" type="text" placeholder="Ditt fulle navn" required />
+
+                <label for="email">E-post</label>
+                <input id="email" name="email" type="email" placeholder="din@epost.no" required />
+
+                <label for="phone">Telefon</label>
+                <input id="phone" name="phone" type="tel" placeholder="+47 123 45 678" required />
+
+                <p id="selectedInfo" class="selected-info warning">
+                  Vennligst velg en dato og tid først
+                </p>
+
+                <button id="confirmBtn" class="btn btn-disabled" type="submit" disabled>
+                  Bekreft booking
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div class="times-section">
+          <h3>Velg tidspunkt</h3>
+          <p id="timeHeading" class="times-subtitle">Ingen dato valgt ennå.</p>
+          <div id="timeSlots" class="time-slots"></div>
+        </div>
+
+        <div id="confirmationSection" class="confirmation-section hidden">
+          <div class="confirmation-box">
+            <div class="checkmark">✓</div>
+            <h3>Takk for din bestilling</h3>
+            <p class="confirmation-subtitle">
+              Etter følge + av ordre-bekreftelse
+            </p>
+
+            <div class="summary-card">
+              <div class="summary-row">
+                <span>Navn</span>
+                <strong id="summaryName"></strong>
+              </div>
+              <div class="summary-row">
+                <span>Dato og tid</span>
+                <strong id="summaryDateTime"></strong>
+              </div>
+              <div class="summary-row">
+                <span>E-post</span>
+                <strong id="summaryEmail"></strong>
+              </div>
+              <div class="summary-row">
+                <span>Telefon</span>
+                <strong id="summaryPhone"></strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Om Jobbguru</h2>
+          <p>
+            Vi er dedikert til å hjelpe deg finne riktig karrierevei og nå dine profesjonelle mål.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="feature-icon icon-red">◎</div>
+            <h3>Finn din retning</h3>
+            <p>
+              Vi hjelper deg med å identifisere dine styrker og interesser,
+              og finne karriereveien som passer best for deg.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-pink">◔</div>
+            <h3>Personlig veiledning</h3>
+            <p>
+              Få én-til-én coaching fra erfarne karriereveiledere
+              som brenner for å hjelpe deg med å nå dine mål.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon icon-orange">↗</div>
+            <h3>Oppnå suksess</h3>
+            <p>
+              Med riktig støtte og verktøy kan du ta karrieren din til
+              neste nivå og oppnå drømmejobben din.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section">
+      <div class="container">
+        <div class="section-intro">
+          <h2>Kontakt oss</h2>
+          <p>Har du spørsmål? Vi er her for å hjelpe deg</p>
+        </div>
+
+        <div class="contact-grid">
+          <article class="contact-card">
+            <div class="contact-icon icon-blue">✉</div>
+            <h3>E-post</h3>
+            <a href="mailto:hei@jobbguru.no">hei@jobbguru.no</a>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon icon-red">☎</div>
+            <h3>Telefon</h3>
+            <a href="tel:+4712345678">+47 123 45 678</a>
+          </article>
+
+          <article class="contact-card">
+            <div class="contact-icon icon-orange">⌖</div>
+            <h3>Adresse</h3>
+            <p>Storgata 1<br />0182 Oslo</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Jobbguru. Alle rettigheter reservert.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

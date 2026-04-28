@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jobbguru Admin</title>
+  <link rel="stylesheet" href="admin.css" />
+</head>
+<body>
+  <header class="admin-topbar">
+    <div class="shell topbar-inner">
+      <a href="index.html" class="brand" aria-label="Tilbake til Jobbguru">
+        <img src="logo_upscaled.png" alt="Jobbguru logo" />
+        <div>
+          <span class="brand-name">Jobbguru</span>
+          <span class="brand-subtitle">Adminpanel</span>
+        </div>
+      </a>
+
+      <div class="topbar-meta">
+        <div class="meta-pill">
+          <span class="meta-label">Sist oppdatert</span>
+          <strong>15. april 2026</strong>
+        </div>
+        <a href="index.html" class="ghost-link">Se nettsiden</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-hero">
+      <div class="shell admin-hero-grid">
+        <div>
+          <p class="eyebrow">Oversikt og planlegging</p>
+          <h1>Administrer bookinger og tilgjengelige tider på ett sted</h1>
+          <p class="hero-copy">
+            Denne siden er laget som designgrunnlag for adminflyten. Her kan du senere koble på databasen for å hente bookinger,
+            vise historikk og registrere nye ledige timer.
+          </p>
+        </div>
+
+        <div class="hero-stats">
+          <article class="stat-card">
+            <span class="stat-number">18</span>
+            <span class="stat-label">Kommende bookinger</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="admin-section">
+      <div class="shell admin-layout">
+        <div class="content-column">
+          <section class="panel">
+            <div class="panel-header">
+              <div>
+                <p class="eyebrow">Bookingoversikt</p>
+                <h2>Alle bookinger</h2>
+              </div>
+              <div class="header-actions">
+                <button class="filter-chip active" type="button">Alle</button>
+                <button class="filter-chip" type="button">Kommende</button>
+                <button class="filter-chip" type="button">Tidligere</button>
+              </div>
+            </div>
+
+            <div class="booking-list">
+              <article class="booking-card upcoming">
+                <div class="booking-status">
+                  <span class="status-dot"></span>
+                  <span>Kommende</span>
+                </div>
+                <div class="booking-main">
+                  <h3>Emma Hansen</h3>
+                  <p>Karrieresamtale og avklaring av neste steg</p>
+                </div>
+                <div class="booking-meta">
+                  <div>
+                    <span class="meta-kicker">Tidspunkt</span>
+                    <strong>20. april 2026 kl. 10:00</strong>
+                  </div>
+                  <div>
+                    <span class="meta-kicker">Kontakt</span>
+                    <strong>emma@eksempel.no</strong>
+                    <span>+47 412 34 567</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="booking-card upcoming">
+                <div class="booking-status">
+                  <span class="status-dot"></span>
+                  <span>Kommende</span>
+                </div>
+                <div class="booking-main">
+                  <h3>Jonas Berg</h3>
+                  <p>CV-gjennomgang og forberedelse til jobbskifte</p>
+                </div>
+                <div class="booking-meta">
+                  <div>
+                    <span class="meta-kicker">Tidspunkt</span>
+                    <strong>22. april 2026 kl. 13:15</strong>
+                  </div>
+                  <div>
+                    <span class="meta-kicker">Kontakt</span>
+                    <strong>jonas@eksempel.no</strong>
+                    <span>+47 936 22 110</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="booking-card past">
+                <div class="booking-status">
+                  <span class="status-dot"></span>
+                  <span>Tidligere</span>
+                </div>
+                <div class="booking-main">
+                  <h3>Maria Solberg</h3>
+                  <p>Veiledning rundt studievalg og videre retning</p>
+                </div>
+                <div class="booking-meta">
+                  <div>
+                    <span class="meta-kicker">Tidspunkt</span>
+                    <strong>9. april 2026 kl. 09:00</strong>
+                  </div>
+                  <div>
+                    <span class="meta-kicker">Kontakt</span>
+                    <strong>maria@eksempel.no</strong>
+                    <span>+47 481 99 551</span>
+                  </div>
+                </div>
+              </article>
+
+              <article class="booking-card past">
+                <div class="booking-status">
+                  <span class="status-dot"></span>
+                  <span>Tidligere</span>
+                </div>
+                <div class="booking-main">
+                  <h3>David Nilsen</h3>
+                  <p>Oppfølgingssamtale etter første kartlegging</p>
+                </div>
+                <div class="booking-meta">
+                  <div>
+                    <span class="meta-kicker">Tidspunkt</span>
+                    <strong>3. april 2026 kl. 14:30</strong>
+                  </div>
+                  <div>
+                    <span class="meta-kicker">Kontakt</span>
+                    <strong>david@eksempel.no</strong>
+                    <span>+47 952 78 014</span>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+
+        <aside class="sidebar-column">
+          <section class="panel availability-panel">
+            <div class="panel-header compact">
+              <div>
+                <p class="eyebrow">Tilgjengelighet</p>
+                <h2>Legg inn ledige tider</h2>
+              </div>
+            </div>
+
+            <form class="availability-form">
+              <label for="slot-date">Dato</label>
+              <input id="slot-date" type="date" />
+
+              <label for="slot-start">Starttid</label>
+              <input id="slot-start" type="time" value="09:00" />
+
+              <label for="slot-note">Notat</label>
+              <textarea id="slot-note" rows="4" placeholder="For eksempel: kun digitale samtaler denne dagen"></textarea>
+
+              <div class="info-box">
+                <strong>45 minutter per time</strong>
+                <p>
+                  Sluttid beregnes automatisk fra starttid når databasen kobles til, slik at hver samtale varer i 45 minutter.
+                </p>
+              </div>
+
+              <button class="primary-button" type="button">Lagre tilgjengelighet</button>
+            </form>
+          </section>
+
+          <section class="panel preview-panel">
+            <div class="panel-header compact">
+              <div>
+                <p class="eyebrow">Forhåndsvisning</p>
+                <h2>Eksempel på slots</h2>
+              </div>
+            </div>
+
+            <div class="slot-preview">
+              <div class="preview-day">
+                <span class="preview-date">20. april 2026</span>
+                <div class="slot-grid">
+                  <span>09:00 - 09:45</span>
+                  <span>09:45 - 10:30</span>
+                  <span>10:30 - 11:15</span>
+                  <span>11:15 - 12:00</span>
+                </div>
+              </div>
+
+              <div class="preview-day">
+                <span class="preview-date">22. april 2026</span>
+                <div class="slot-grid">
+                  <span>13:15 - 14:00</span>
+                  <span>14:00 - 14:45</span>
+                  <span>14:45 - 15:30</span>
+                </div>
+              </div>
+            </div>
+          </section>
+        </aside>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
